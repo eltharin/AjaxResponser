@@ -10,5 +10,8 @@
     "license": "GPL-3.0",
 	"type": "symfony-bundle",
     "minimum-stability": "dev",
-    "prefer-stable": true
+    "prefer-stable": true,
+    "require" : {
+        "symfony/css-selector": "*"
+    }
 }

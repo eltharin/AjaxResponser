@@ -91,7 +91,10 @@ class AjaxResponseConverterEventSubscriber implements EventSubscriberInterface
                         }
                         catch(\Exception $e)
                         {
-                            $data['crawler_error'] = $e;
+                            $data['crawler_error'] = [
+                                $e->getCode(),
+                                $e->getMessage(),
+                            ];
                         }
 
                     }
